@@ -74,6 +74,7 @@ export function FormularioLogin() {
       <PixelField
         rotulo="SENHA"
         type="password"
+        revelavel
         name="senha"
         autoComplete="current-password"
         placeholder="••••••••"
@@ -100,7 +101,7 @@ export function FormularioLogin() {
         </p>
       ) : null}
 
-      <PixelButton type="submit" disabled={enviando} className="mt-2">
+      <PixelButton type="submit" disabled={enviando} className="mt-2 w-full">
         {enviando ? "CONECTANDO..." : "INICIAR SESSÃO"}
       </PixelButton>
     </form>
