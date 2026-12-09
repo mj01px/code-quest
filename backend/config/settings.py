@@ -374,9 +374,7 @@ USE_TZ = True
 STATIC_URL = 'static/'
 
 
-# Endurecimento da auditoria pré-banca (2026-11-14). Fica no fim do arquivo de
-# propósito: a rastreabilidade em Docs/ cita este arquivo por número de linha, e
-# inserir nos blocos acima deslocaria todas as referências.
+# Endurecimento da auditoria pré-banca (2026-11-14).
 
 # Byte NUL na URL vira 400 antes de chegar ao banco (apps/core/middleware.py).
 MIDDLEWARE.insert(1, 'apps.core.middleware.RecusarNul')

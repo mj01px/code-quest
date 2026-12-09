@@ -1,5 +1,5 @@
 // Conteúdo do FAQ (/faq). Toda resposta descreve o que a plataforma faz hoje:
-// mudou a regra no código, muda aqui e no Docs/Manual_do_Usuario.md.
+// mudou a regra no código, muda aqui.
 //
 // Marcação aceita nas respostas (texto puro, para a busca funcionar):
 //   **negrito**           para nome de tela ou botão

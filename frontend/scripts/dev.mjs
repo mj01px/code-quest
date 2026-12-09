@@ -3,8 +3,6 @@
 // escrita ao detectar variaveis de ambiente de agentes, como as listadas
 // abaixo). Esses arquivos sao instrucoes de ferramenta, nao fazem parte do
 // CodeQuest e nao devem poluir o ambiente de trabalho nem o repositorio.
-// Isto e higiene do ambiente, nao ocultacao: o uso de IA no desenvolvimento
-// deste projeto e reconhecido e documentado em Docs/Arthur quando aplicavel.
 import { spawn } from "node:child_process";
 import { createRequire } from "node:module";
 
